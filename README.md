@@ -107,23 +107,6 @@ me.say_hi()
 
 ---
 
-## Featured Projects
-
-| Project | Description |
-|:---|:---|
-| **Enterprise RAG System** | Advanced document retrieval with vector search, evaluation and source-grounded answers |
-| **Agentic AI with MCP** | AI agents with external tools, API integrations and MCP servers |
-| **LLM Evaluation Dashboard** | Evaluation and monitoring of LLM applications using RAGAS |
-
----
-
-## Professional Experience
-
-**GenAI Developer** | Zotz Klimas<br/>
-Building production-oriented RAG applications, HR chatbots and AI-powered workflow automation.
-
-**Working Student – Data Analysis & AI** | evocenta GmbH<br/>
-Data preparation, Python development and support for AI projects.
 
 ---
 
